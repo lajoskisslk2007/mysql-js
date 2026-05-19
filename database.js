@@ -16,3 +16,4 @@ pool.query('select omaz from fo_tabla',(err,results,fields)=>{
     return console.log('Lekérdezés eredménye:', results);
 })
 module.exports=pool;
+//asdasd
